@@ -1,5 +1,16 @@
 ##Pre Zooniverse processing workflow
 
+1) rename images with camera ID
+
+2) resizing to 1000 x 750
+
+3) extract metadata using exif tool - create .csv with metadata
+
+4) create time lapse - use NOON images from each day and create movie 
+
+5) submit to zooniverse
+
+####NOTE: should have renamed images, zooniverse images, and csv files
 
 ##Post Zooniverse processing workflow
 
