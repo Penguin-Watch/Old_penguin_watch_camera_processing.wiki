@@ -26,3 +26,9 @@
 - the 'obliquen-ess' of the camera
 - density threshold
 - number of nests
+
+
+
+####For METHODS paper:
+
+- as above, but use k-means instead of Step 8
