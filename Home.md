@@ -1,4 +1,7 @@
-##Processing workflow
+##Pre Zooniverse processing workflow
+
+
+##Post Zooniverse processing workflow
 
 1) zooniverse out consensus data
 
